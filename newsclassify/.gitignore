@@ -1,4 +1,12 @@
 .venv/
 models/
 data/raw/
+data/processed/*.csv
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+*.secret
 __pycache__/
